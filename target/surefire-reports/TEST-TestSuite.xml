@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<testsuite tests="5" failures="0" name="TestSuite" time="147.489" errors="0" skipped="0">
+<testsuite tests="1" failures="0" name="TestSuite" time="23.695" errors="0" skipped="0">
   <properties>
     <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
     <property name="java.vm.version" value="21.0.13.1+4-LTS-22"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.13.1\bin"/>
-    <property name="browser" value="firefox"/>
+    <property name="browser" value="chrome"/>
     <property name="maven.multiModuleProjectDirectory" value="E:\SeleniumJava\CucumberFrameworkRahulShetty"/>
     <property name="java.vm.vendor" value="Oracle Corporation"/>
     <property name="java.vendor.url" value="https://java.oracle.com/"/>
@@ -42,12 +42,12 @@
     <property name="user.timezone" value="Asia/Calcutta"/>
     <property name="file.encoding" value="UTF-8"/>
     <property name="java.specification.version" value="21"/>
-    <property name="cucumber.filter.tags" value="@searchProduct"/>
+    <property name="cucumber.filter.tags" value="@checkoutProduct"/>
     <property name="user.name" value="Dilip Hatagale"/>
     <property name="java.class.path" value="C:\Program Files\apache-maven-3.6.3\bin\..\boot\plexus-classworlds-2.6.0.jar"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.arch.data.model" value="64"/>
-    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher test -Dcucumber.filter.tags=@searchProduct -Dbrowser=firefox"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher test -Dcucumber.filter.tags=@checkoutProduct -Dbrowser=chrome"/>
     <property name="java.home" value="C:\Program Files\Java\jdk-21.0.13.1"/>
     <property name="user.language" value="en"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
@@ -63,9 +63,5 @@
     <property name="sun.cpu.endian" value="little"/>
     <property name="sun.cpu.isalist" value="amd64"/>
   </properties>
-  <testcase classname="cucumberOptions.TestNGTestRunner" name="runScenario" time="25.443"/>
-  <testcase classname="cucumberOptions.TestNGTestRunner" name="runScenario" time="28.126"/>
-  <testcase classname="cucumberOptions.TestNGTestRunner" name="runScenario" time="27.351"/>
-  <testcase classname="cucumberOptions.TestNGTestRunner" name="runScenario" time="29.745"/>
-  <testcase classname="cucumberOptions.TestNGTestRunner" name="runScenario" time="36.824"/>
+  <testcase classname="cucumberOptions.TestNGTestRunner" name="runScenario" time="23.695"/>
 </testsuite>
