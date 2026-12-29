@@ -2,42 +2,42 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-28T22:42:17 IST" name="Command line suite" finished-at="2026-12-28T22:42:45 IST" duration-ms="27206">
+  <suite started-at="2026-12-29T09:50:58 IST" name="Command line suite" finished-at="2026-12-29T09:51:36 IST" duration-ms="38135">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestNGTestRunner@769f71a9]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-12-28T22:42:17 IST" name="Command line test" finished-at="2026-12-28T22:42:45 IST" duration-ms="27206">
+    <test started-at="2026-12-29T09:50:58 IST" name="Command line test" finished-at="2026-12-29T09:51:36 IST" duration-ms="38135">
       <class name="cucumberOptions.TestNGTestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:cucumberOptions.TestNGTestRunner@769f71a9]" started-at="2026-12-28T22:42:17 IST" name="setUpClass" finished-at="2026-12-28T22:42:19 IST" duration-ms="2058" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:cucumberOptions.TestNGTestRunner@769f71a9]" started-at="2026-12-29T09:50:58 IST" name="setUpClass" finished-at="2026-12-29T09:51:01 IST" duration-ms="3634" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@6c0b51da]]>
+                <![CDATA[org.testng.TestRunner@5a4dda2]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestNGTestRunner@769f71a9]" started-at="2026-12-28T22:42:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T22:42:43 IST" duration-ms="23689" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestNGTestRunner@769f71a9]" started-at="2026-12-29T09:51:02 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-29T09:51:35 IST" duration-ms="33498" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA["place order for Brocolli - 1 Kg 3 quantity"]]>
+                <![CDATA["search Experience product home page and offer page"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA["In this we validate cart added is displayed as expected"]]>
+                <![CDATA["This is all about seach and place order https://rahulshettyacademy.com/seleniumPractise/#/"]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:cucumberOptions.TestNGTestRunner@769f71a9]" started-at="2026-12-28T22:42:43 IST" name="tearDownClass" finished-at="2026-12-28T22:42:45 IST" duration-ms="1361" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:cucumberOptions.TestNGTestRunner@769f71a9]" started-at="2026-12-29T09:51:35 IST" name="tearDownClass" finished-at="2026-12-29T09:51:36 IST" duration-ms="799" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
